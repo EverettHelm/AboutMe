@@ -33,10 +33,14 @@ data_social:
 menu:
   - title: Home
     url: /
+  - title: Acedemics
+    url: /acedemics/
   - title: Proffesional
     url: /about/
   - title: Personal
     url: /whimmsy/
+  - title: Extra-Curricular
+    url: /extra-curricular/
   - title: Contact
     url: /contact/
 

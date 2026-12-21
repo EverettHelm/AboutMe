@@ -1,12 +1,12 @@
 ---
 layout: home
 title: Home
-description: I am Everett Helm a student, researcher, and most importantly a nerd. This page is meant to represent a more wholistic version of who I am in a way that no resume or CV can show.
+description: This is a quick navigational home base with some quick introductions.
 ---
 
-# Welcome
+# Who am I?
 
-I am Everett Helm a student, researcher, and most importantly a nerd. This page is meant to represent a more wholistic version of who I am in a way that no resume or CV can show.
+I am Everett Helm, an aspiring scientist that is making the best of life. I am 4th year undergraduate student at Ohio State University, studying physics and astronomy. I have 3+ years research experince in a number of labs and I love to talk about it! If you are interested in my research and scholarly puruits check out the [Acedemics page]({{ '/acedemics/' | relative_url }}).
 
 My acedemic and proffesional information can be found in "Resume and CV" on the left, or down below 
 
