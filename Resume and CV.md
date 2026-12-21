@@ -34,8 +34,6 @@ Published paper: Insert at end of summer
 
     My current work is improving the horizontally polarized antenna for the deep ice antennas. This antenna exploration is primarily done through XFdtd (an electromagnetic finite time domain simulation) to improve upon the current proposed designs. 
 
-    Published work soon?????????
-
   </p>
 
     CoRaLS
