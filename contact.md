@@ -6,7 +6,7 @@ permalink: /contact/
 
 You are welcome to contact me through any of the below methods! Other than this website I prefer a more private life, so don't expect too find anything new. 
 
-I am very busy and may take up to 48 hours to respond (depending on my schedule that week). I check my academic contact the most frequently, followed by discord. 
+I am very busy and may take up to 48 hours to respond. I check my academic email the most frequently, followed by discord.
 
 ## Methods
 
