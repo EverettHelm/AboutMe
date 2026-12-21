@@ -40,17 +40,41 @@ Within my time in Dr. Hughes lab I have had the amazing privilege to work on a n
 
 ##### The Cosmic Ray Lunar Sounder (CoRaLS)
 
-CoRaLS is a novel instrumentation project funded by NASA that aims to detect giga-ton deposits of water-ice underneath the lunar surface near the poles of the moon by probing underneath the surface with cosmic ray interactions. Using cosmic rays as the active power source of radio emission allows a satalite to carry radio antennas that probe the most likely candidates of ice-deposits. This novel approach allows deeper penetration into regolith, over areas currently unobtainable by self probing orbiters.
-
-I assist former PhD canadite (now Post-Doc at University of Hawaii), Payton Linton, in simulations exploring how electromagnetic pulses propiagte through the lunar regolith and how varying rock distribution models would effect resulting signals. Using XFdtd, we simulated a number of rock distributions to estimate how different regions of the moon might effect the total signal loss. Primarily focused on the Chinese Chang'e missions, we were able to conclude that the signal stength of cosmic ray emissions would be viable to probe at the intended depths.
-
-If NASA decides to pursue further lunar missions, CoRaLS may offer an oportunity to identify ideal locations for lunar bases. Not only designed to detect giga-tonn deposits of water, but also able to identify former lava channels that could be used for base construction.
+<div class="research-pair research-pair--image-right">
+  <figure class="research-pair__figure">
+    <img src="{{ '/assets/img/lunar_vertical.jpg' | relative_url }}"
+        alt="Vertical portrait of the moon">
+    <figcaption>
+    <span class="research-pair__credit">
+      Lunar Portrait by <a href="https://wallpapercave.com/w/wp13021366">Sadakoleo</a>.
+    </span>
+    </figcaption>
+  </figure>
+  <div class="research-pair__description">
+  <p>CoRaLS is a novel instrumentation project funded by NASA that aims to detect giga-ton deposits of water-ice underneath the lunar surface near the poles of the moon by probing underneath the surface with cosmic ray interactions. Using cosmic rays as the active power source of radio emission allows a satalite to carry radio antennas that probe the most likely candidates of ice-deposits. This novel approach allows deeper penetration into regolith, over areas currently unobtainable by self probing orbiters.</p>
+  <p>I assist former PhD canadite (now Post-Doc at University of Hawaii), Payton Linton, in simulations exploring how electromagnetic pulses propiagte through the lunar regolith and how varying rock distribution models would effect resulting signals. Using XFdtd, we simulated a number of rock distributions to estimate how different regions of the moon might effect the total signal loss. Primarily focused on the Chinese Chang'e missions, we were able to conclude that the signal stength of cosmic ray emissions would be viable to probe at the intended depths.</p>
+  <p>If NASA decides to pursue further lunar missions, CoRaLS may offer an oportunity to identify ideal locations for lunar bases. Not only designed to detect giga-tonn deposits of water, but also able to identify former lava channels that could be used for base construction.</p>
+  </div>
+</div>
 
 ##### The Payload for Ultrahigh Energy Observation (PUEO)
 
-PUEO is a ballon based experiment, that flew in antartica Dec 2025 - Jan 2026. The research goals are to use the abundant glacial ice as a medium to detect UHE neutrinos. By measuring the radio emissions we hope to reconstruct these events to further study these elusive interactions.
-
-I currently am working on PEUO as my undergraduate thesis work, where I classify the different event types from the raw waveforms using machine learning methods. I am excited to share my results soon!
+<div class="research-pair">
+  <figure class="research-pair__figure">
+    <img src="{{ '/assets/img/PUEO.jpg' | relative_url }}"
+         alt="Rendering of PUEO">
+    <figcaption>
+    <span>Rendering of PUEO.</span>
+    <span class="research-pair__credit">
+      Found on Dr. Abigail Vieregg's <a href="https://science.nasa.gov/people/abigail-vieregg/">NASA page</a>.
+    </span>
+  </figcaption>
+  </figure>
+  <div class="research-pair__description">
+    <p>PUEO is a ballon based experiment, that flew in antartica Dec 2025 - Jan 2026. The research goals are to use the abundant glacial ice as a medium to detect UHE neutrinos. By measuring the radio emissions we hope to reconstruct these events to further study these elusive interactions.</p>
+    <p>I currently am working on PEUO as my undergraduate thesis work, where I classify the different event types from the raw waveforms using machine learning methods. I am excited to share my results soon!</p>
+  </div>
+</div>
 
 #### DAAD-RISE Intern, Dr. Mathias Kläui's Lab (May-August 2026):
 
