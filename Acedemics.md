@@ -1,12 +1,12 @@
 ---
 layout: page
-title: Acedemics
+title: Academics
 permalink: /acedemics/
 ---
 
 ## General Information
 
-- **School:** Ohio State University
+- **School:** The Ohio State University
 - **Degree:** Bachelors of Science (BS)
 - **Major(s):** Physics/Astronomy double major
 - **Distinction:** Honors with research distinction
@@ -20,27 +20,27 @@ permalink: /acedemics/
 
 Within my time in Dr. Hughes lab I have had the amazing privilege to work on a number of facinating projects. This will give a brief explination of the experiment, followed by what my project entailed. 
 
-##### Radio Neutrino Observatory in Greenland (RNO-G)
+    ##### Radio Neutrino Observatory in Greenland (RNO-G)
 
-RNO-G is an in ice neutrino detector that aims to detect ultra high energy (UHE) neutrinos by measuring the askaryan radiation from UHE events. This project seeks to detect the highest energy particles theorized, and continue to imporve UHE neutrino flux limits. This work informs the planned upgrades to the well known IceCube neutrino observatory, which recently won the 2027 physics nobel prize.
+    RNO-G is an in ice neutrino detector that aims to detect ultra high energy (UHE) neutrinos by measuring the askaryan radiation from UHE events. This project seeks to detect the highest energy particles theorized, and continue to imporve UHE neutrino flux limits. This work informs the planned upgrades to the well known IceCube neutrino observatory, which recently won the 2027 physics nobel prize.
 
-My work on RNO-G was focused on improving the horizontally polarized antenna for the deep ice antennas. This exploration used XFdtd (an electromagnetic finite definite time domain simulation) to improve upon the current proposed designs. I developed my own antenna designs, comparing them with the current leading simulations within the collaboration. I am wrapping up this project after discovering the current simulations setup was outdated, writing up a report to be shown internally to the collaboration, and updating/replacing old simulations.
+    My work on RNO-G was focused on improving the horizontally polarized antenna for the deep ice antennas. This exploration used XFdtd (an electromagnetic finite definite time domain simulation) to improve upon the current proposed designs. I developed my own antenna designs, comparing them with the current leading simulations within the collaboration. I am wrapping up this project after discovering the current simulations setup was outdated, writing up a report to be shown internally to the collaboration, and updating/replacing old simulations.
 
-These simulations will be used as the new standard across the collaboration, improving our model of instrument preformance.
+    These simulations will be used as the new standard across the collaboration, improving our model of instrument preformance.
 
-##### The Cosmic Ray Lunar Sounder (CoRaLS)
+    ##### The Cosmic Ray Lunar Sounder (CoRaLS)
 
-CoRaLS is a novel instrumentation project funded by NASA that aims to detect giga-ton deposits of water-ice underneath the lunar surface near the poles of the moon by probing underneath the surface with cosmic ray interactions. Using cosmic rays as the active power source of radio emission allows a satalite to carry radio antennas that probe the most likely candidates of ice-deposits. This novel approach allows deeper penetration into regolith, over areas currently unobtainable by self probing orbiters.
+    CoRaLS is a novel instrumentation project funded by NASA that aims to detect giga-ton deposits of water-ice underneath the lunar surface near the poles of the moon by probing underneath the surface with cosmic ray interactions. Using cosmic rays as the active power source of radio emission allows a satalite to carry radio antennas that probe the most likely candidates of ice-deposits. This novel approach allows deeper penetration into regolith, over areas currently unobtainable by self probing orbiters.
 
-I assist former PhD canadite (now Post-Doc at University of Hawaii), Payton Linton, in simulations exploring how electromagnetic pulses propiagte through the lunar regolith and how varying rock distribution models would effect resulting signals. Using XFdtd, we simulated a number of rock distributions to estimate how different regions of the moon might effect the total signal loss. Primarily focused on the Chinese Chang'e missions, we were able to conclude that the signal stength of cosmic ray emissions would be viable to probe at the intended depths.
+    I assist former PhD canadite (now Post-Doc at University of Hawaii), Payton Linton, in simulations exploring how electromagnetic pulses propiagte through the lunar regolith and how varying rock distribution models would effect resulting signals. Using XFdtd, we simulated a number of rock distributions to estimate how different regions of the moon might effect the total signal loss. Primarily focused on the Chinese Chang'e missions, we were able to conclude that the signal stength of cosmic ray emissions would be viable to probe at the intended depths.
 
-If NASA decides to pursue further lunar missions, CoRaLS may offer an oportunity to identify ideal locations for lunar bases. Not only designed to detect giga-tonn deposits of water, but also able to identify former lava channels that could be used for base construction.
+    If NASA decides to pursue further lunar missions, CoRaLS may offer an oportunity to identify ideal locations for lunar bases. Not only designed to detect giga-tonn deposits of water, but also able to identify former lava channels that could be used for base construction.
 
-##### The Payload for Ultrahigh Energy Observation (PUEO)
+    ##### The Payload for Ultrahigh Energy Observation (PUEO)
 
-PUEO is a ballon based experiment, that flew in antartica Dec 2025 - Jan 2026. The research goals are to use the abundant glacial ice as a medium to detect UHE neutrinos. By measuring the radio emissions we hope to reconstruct these events to further study these elusive interactions.
+    PUEO is a ballon based experiment, that flew in antartica Dec 2025 - Jan 2026. The research goals are to use the abundant glacial ice as a medium to detect UHE neutrinos. By measuring the radio emissions we hope to reconstruct these events to further study these elusive interactions.
 
-I currently am working on PEUO as my undergraduate thesis work, where I classify the different event types from the raw waveforms using machine learning methods. I am excited to share my results soon!
+    I currently am working on PEUO as my undergraduate thesis work, where I classify the different event types from the raw waveforms using machine learning methods. I am excited to share my results soon!
 
 ### DAAD-RISE Intern at Johannes Gutenberg-Universität Mainz, Germany
 
@@ -60,7 +60,9 @@ I learned how to fabricate thin film samples using pulsed laser deposition and s
 
 - "Sublattice-sensitive orbital magneto transport in rare-earth iron garnet/metal Heterostructures" (4th author), plans to submit to PRL in late December 2027
 
-### Dr. Chris Orbans's Lab (Jun 2024 - Aug 2024)
+### Ohio State University research assistant
+
+### Dr. Christopher Orbans's Lab (Jun 2024 - Aug 2024)
 
 Within this lab the primary project I contribute towards was a machine learning model that could tune experimental parameters of pulsed laser setups typically used in High Energy Density, or plasma physics labs.
 
@@ -78,10 +80,10 @@ I collected and digitized data from relevant literature to train a machine learn
   - MECHENG 2010: Statics (Engineering)
   - MECHENG 2030: Dynamics (Engineering)
 - Statistical and Thermal Physics
-  - Statistical Mechanics (Physics, enrolled)
-  - Thermal Mechanics (Engineering)
+  - PHYSICS 5600: Statistical Mechanics (Physics, enrolled)
+  - MECHENG 3501: Thermal Mechanics (Engineering)
 - Topics in Astroparticle Physics I (Unofficial audit)
-  - Graduate level topics class focused on experimental astroparticle physics.
+  - PHYSICS 8803: Graduate experimental astroparticle physics topics.
 
 ### Experimental Physics
 

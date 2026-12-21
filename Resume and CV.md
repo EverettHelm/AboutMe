@@ -1,6 +1,6 @@
 ---
 layout: about
-title: Acedemic and Proffesional Information
+title: Academic and Proffesional Information
 permalink: /about/
 ---
 
