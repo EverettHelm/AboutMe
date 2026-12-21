@@ -19,11 +19,24 @@ Within my time in Dr. Hughes lab I have had the amazing privilege to work on a n
 
 ##### Radio Neutrino Observatory in Greenland (RNO-G)
 
-RNO-G is an in ice neutrino detector that aims to detect ultra high energy (UHE) neutrinos by measuring the askaryan radiation from UHE events. This project seeks to detect the highest energy particles theorized, and continue to imporve UHE neutrino flux limits. This work informs the planned upgrades to the well known IceCube neutrino observatory, which recently won the 2027 physics nobel prize.
+<div class="research-pair">
+  <figure class="research-pair__figure">
+    <img src="{{ '/assets/img/rno-g.png' | relative_url }}"
+         alt="RNO-G detector">
+    <figcaption>
+    <span>RNO-G station design.</span>
+    <span class="research-pair__credit">
+      Source: <a href="https://www.researchgate.net/figure/Left-A-diagram-of-an-RNO-G-Station-The-Power-String-on-the-left-holds-the-antennas_fig7_359368229">RNO-G Collaboration</a>.
+    </span>
+  </figcaption>
+  </figure>
+  <div class="research-pair__description">
+    <p>RNO-G is an in ice neutrino detector that aims to detect ultra high energy (UHE) neutrinos by measuring the askaryan radiation from UHE events. This project seeks to detect the highest energy particles theorized, and continue to imporve UHE neutrino flux limits. This work informs the planned upgrades to the well known IceCube neutrino observatory, which recently won the 2027 physics nobel prize.</p>
+    <p>My work on RNO-G was focused on improving the horizontally polarized antenna for the deep ice antennas. This exploration used XFdtd (an electromagnetic finite definite time domain simulation) to improve upon the current proposed designs. I developed my own antenna designs, comparing them with the current leading simulations within the collaboration. I am wrapping up this project after discovering the current simulations setup was outdated, writing up a report to be shown internally to the collaboration, and updating/replacing old simulations.
 
-My work on RNO-G was focused on improving the horizontally polarized antenna for the deep ice antennas. This exploration used XFdtd (an electromagnetic finite definite time domain simulation) to improve upon the current proposed designs. I developed my own antenna designs, comparing them with the current leading simulations within the collaboration. I am wrapping up this project after discovering the current simulations setup was outdated, writing up a report to be shown internally to the collaboration, and updating/replacing old simulations.
-
-These simulations will be used as the new standard across the collaboration, improving our model of instrument preformance.
+  These simulations will be used as the new standard across the collaboration, improving our model of instrument preformance.</p>
+  </div>
+</div>
 
 ##### The Cosmic Ray Lunar Sounder (CoRaLS)
 
@@ -57,7 +70,7 @@ I learned how to fabricate thin film samples using pulsed laser deposition and s
 
 ### OSU Research Assistant, Dr. Christopher Orbans's Lab (Jun 2024 - Aug 2024)
 
-Within this lab the primary project I contribute towards was a machine learning model that could tune experimental parameters of pulsed laser setups typically used in High Energy Density, or plasma physics labs.
+Within this lab the primary project I contribute towards was a machine learning model that could tune experimental parameters of pulsed laser setups typically used in high energy Density, or plasma physics labs. That summer I attended the University of Michigans High Energy Density Summer School (HEDSS), where I learned about astrophysics and motivated my lab change. 
 
 I collected and digitized data from relevant literature to train a machine learning algorithm for pulsed laser experimental setups.
 
