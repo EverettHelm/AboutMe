@@ -21,3 +21,8 @@ Socials:
 Professional: 
 - GitHub: https://github.com/EverettHelm
 - LinkedIn: https://linkedin.com/in/everett-helm-730131282
+
+
+## Resume and CV File
+
+<a href="{{ '/assets/img/Helm_ResumeCV.pdf' | relative_url }}" download>Download my Resume and CV (PDF)</a>

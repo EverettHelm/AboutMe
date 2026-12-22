@@ -78,7 +78,20 @@ Within my time in Dr. Hughes lab I have had the amazing privilege to work on a n
 
 #### DAAD-RISE Intern, Dr. Mathias Kläui's Lab (May-August 2026):
 
-The German Academic Exchnage Servive (DAAD), offers a competative undergraduate internship (RISE) where students from around the world can join German based labs in leading edge science. I was awarded the internship during the summer of 2026, where I studied insulator spintronics in Dr. Mathias Kläui's Lab, at the Johannes-Gutenberg University of Mainz (JGU). I was also selected to be a conference speaker at the DAAD-RISE conference where I had the opportunity to present my work. 
+<div class="research-pair research-pair--image-right">
+  <figure class="research-pair__figure">
+    <img src="{{ '/assets/img/DAAD_Logo.jpeg' | relative_url }}"
+        alt="DAAD Logo">
+    <figcaption>
+    <span class="research-pair__credit">
+      <a href="https://www.shiksha.com/studyabroad/daad-what-it-is-and-what-it-does-articlepage-385">DAAD-RISE Info</a>.
+    </span>
+    </figcaption>
+  </figure>
+  <div class="research-pair__description">
+  <p>The German Academic Exchnage Servive (DAAD), offers a competative undergraduate internship (RISE) where students from around the world can join German based labs in leading edge science. I was awarded the internship during the summer of 2026, where I studied insulator spintronics in Dr. Mathias Kläui's Lab, at the Johannes-Gutenberg University of Mainz (JGU). I was also selected to be a conference speaker at the DAAD-RISE conference where I had the opportunity to present my work. </p>
+  </div>
+</div>
 
 ##### Experimental Insulator Spintronics
 
@@ -94,11 +107,21 @@ I learned how to fabricate thin film samples using pulsed laser deposition and s
 
 ### OSU Research Assistant, Dr. Christopher Orbans's Lab (Jun 2024 - Aug 2024)
 
-Within this lab the primary project I contribute towards was a machine learning model that could tune experimental parameters of pulsed laser setups typically used in high energy Density, or plasma physics labs. That summer I attended the University of Michigans High Energy Density Summer School (HEDSS), where I learned about astrophysics and motivated my lab change. 
+<div class="research-pair">
+  <figure class="research-pair__figure">
+    <img src="{{ '/assets/img/HEDSS_photo.jpg' | relative_url }}"
+         alt="University of Michigan HEDSS Group Photo">
+    <figcaption>
+    <span>University of Michigan HEDSS 2025</span>
+  </figcaption>
+  </figure>
+  <div class="research-pair__description">
+    <p>Within this lab the primary project I contribute towards was a machine learning model that could tune experimental parameters of pulsed laser setups typically used in high energy Density, or plasma physics labs. That summer I attended the University of Michigan's High Energy Density Summer School (HEDSS), where I learned about astrophysics and motivated my lab change.</p>
+    <p>I collected and digitized data from relevant literature to train a machine learning algorithm for pulsed laser experimental setups.</p>
+  </div>
+</div>
 
-I collected and digitized data from relevant literature to train a machine learning algorithm for pulsed laser experimental setups.
-
-## Peer Mentor (OSU Marion campus)
+## Peer Mentor
 
 I was a peer mentor on the Marion Campus my freshman year AU23-SP24. At Ohio State Marion, Peer Coaches are experienced typically upper class students trained in the student journey at Ohio State, understanding factors that affect new students' success in the first semester. Peer Coaches can assist with study skills, time management, note taking, organization, and more.  
 
@@ -109,12 +132,12 @@ I was a peer mentor on the Marion Campus my freshman year AU23-SP24. At Ohio Sta
 - PHYSICS 5400/01H: Honors Electromagnetism (2 semesters)
 - PHYSICS 5500/01H: Honors Quantum Mechanics (2 semesters)
 - Classical Mechanics/Modern Physics
-  - PHYSICS 2300/01: Intermediate Mechanics I & II (Physics)
-  - MECHENG 2010: Statics (Engineering)
-  - MECHENG 2030: Dynamics (Engineering)
+  - PHYSICS 2300/01: Intermediate Mechanics I & II 
+  - MECHENG 2010: Statics
+  - MECHENG 2030: Dynamics 
 - Statistical and Thermal Physics
-  - PHYSICS 5600: Statistical Mechanics (Physics, enrolled)
-  - MECHENG 3501: Thermal Mechanics (Engineering)
+  - PHYSICS 5600: Statistical Mechanics (Enrolled)
+  - MECHENG 3501: Thermal Mechanics
 - Topics in Astroparticle Physics I (Unofficial audit)
   - PHYSICS 8803: Graduate experimental astroparticle physics topics.
 
