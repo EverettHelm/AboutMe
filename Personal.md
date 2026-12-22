@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Personal
-permalink: /whimmsy/
+permalink: /personal/
 ---
 
 

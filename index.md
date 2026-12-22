@@ -1,7 +1,7 @@
 ---
 layout: home
 title: Home
-description: This is a quick navigational home base with some quick introductions.
+description: This is a quick navigational home base with some quick introductions. The nav bar to the left slided when dragged to open the full menu!
 ---
 # Who am I?
 
