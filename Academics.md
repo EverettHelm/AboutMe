@@ -95,9 +95,19 @@ Within my time in Dr. Hughes lab I have had the amazing privilege to work on a n
 
 ##### Experimental Insulator Spintronics
 
-Spintroics in a subfield within condensed matter research focused on exploring how the intrinsic spin of particle/molecules can be manipulated for next generation devices. Dr. Kläui's lab focuses on insulators to isolate the spin and magnetic currents in thin film materials. 
-
-I learned how to fabricate thin film samples using pulsed laser deposition and sputtering chambers to create a number of samples used in the publications listed below. With these samples I etched our devices using optical lithography machines, and measured the sample materials crystal structure/thicknesses using X-Ray Diffraction and X-Ray Reflectivity. We then measured and quantified the spin/magnetic current as we varried the voltage and tempurautures using cryo-stat chambers. The exact findings of our work is soon to be published (hopefully) in PRL. 
+<div class="research-pair research-pair--image-right">
+  <figure class="research-pair__figure">
+    <img src="{{ '/assets/img/Clean_room.jpg' | relative_url }}"
+        alt="PPE in the clean room">
+    <figcaption>
+    In the cleanroom making my samples
+    </figcaption>
+  </figure>
+  <div class="research-pair__description">
+  <p>Spintroics in a subfield within condensed matter research focused on exploring how the intrinsic spin of particle/molecules can be manipulated for next generation devices. Dr. Kläui's lab focuses on insulators to isolate the spin and magnetic currents in thin film materials.</p>
+  <p>I learned how to fabricate thin film samples using pulsed laser deposition and sputtering chambers to create a number of samples used in the publications listed below. With these samples I etched our devices using optical lithography machines, and measured the sample materials crystal structure/thicknesses using X-Ray Diffraction and X-Ray Reflectivity. We then measured and quantified the spin/magnetic current as we varried the voltage and tempurautures using cryo-stat chambers. The exact findings of our work is soon to be published (hopefully) in PRL. </p>
+  </div>
+</div>
 
 **Paper Titles:**
 
