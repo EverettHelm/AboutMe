@@ -43,7 +43,7 @@ permalink: /personal/
 
 <div class="research-pair research-pair--image-right">
   <figure class="research-pair__figure">
-    <img src="{{ '/assets/img/Ren_Faire_2.jpg' | relative_url }}"
+    <img src="{{ '/assets/img/Ren_Faire_Better.jpg' | relative_url }}"
         alt="Ren Faire Costume">
   </figure>
   <div class="research-pair__description">
